@@ -30,7 +30,7 @@ export default function Home() {
       {/* Desktop Layout */}
       <div className="hidden md:flex w-full gap-6 items-center justify-center">
         {/* Left Panel - Astronaut Image */}
-        <div className="relative overflow-hidden bg-gradient-to-br from-purple-500 via-pink-400 to-cyan-300 rounded-4xl flex items-center justify-center shadow-2xl flex-shrink-0 aspect-[4/5]" style={{ width: '42%' }}>
+        <div className="relative overflow-hidden bg-linear-to-br from-purple-500 via-pink-400 to-cyan-300 rounded-4xl flex items-center justify-center shadow-2xl shrink-0 aspect-4/5" style={{ width: '42%' }}>
           {/* Image */}
           <Image
             src="/astronauta.jpeg"
@@ -49,7 +49,7 @@ export default function Home() {
               <h1 className="text-4xl font-bold leading-tight">
                 Exploring new frontiers, one step at a Time.
               </h1>
-              <p className="text-sm font-light">Beyond Earth's grasp</p>
+              <p className="text-sm font-light">Beyond Earth&apos;s grasp</p>
             </div>
           </div>
         </div>
@@ -201,7 +201,7 @@ export default function Home() {
       <div className="md:hidden w-full max-w-sm">
         <div className="space-y-6">
           {/* Astronaut Card */}
-          <div className="relative overflow-hidden bg-gradient-to-br from-purple-500 via-pink-400 to-cyan-300 rounded-4xl aspect-[4/5] shadow-xl">
+          <div className="relative overflow-hidden bg-linear-to-br from-purple-500 via-pink-400 to-cyan-300 rounded-4xl aspect-4/5 shadow-xl">
             {/* Image */}
             <Image
               src="/astronauta.jpeg"
@@ -220,7 +220,7 @@ export default function Home() {
                 <h1 className="text-2xl font-bold leading-tight">
                   Exploring new frontiers, one step at a Time.
                 </h1>
-                <p className="text-xs font-light">Beyond Earth's grasp</p>
+                <p className="text-xs font-light">Beyond Earth&apos;s grasp</p>
               </div>
             </div>
           </div>
